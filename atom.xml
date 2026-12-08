@@ -6,7 +6,7 @@
   <link href="https://superfreazy.github.io/atom.xml" rel="self"/>
   
   <link href="https://superfreazy.github.io/"/>
-  <updated>2026-12-08T05:27:25.299Z</updated>
+  <updated>2026-12-08T13:31:46.646Z</updated>
   <id>https://superfreazy.github.io/</id>
   
   <author>
@@ -15,6 +15,149 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>把两台 2019 年的 Amlogic 电视 root 掉、清预装、换桌面</title>
+    <link href="https://superfreazy.github.io/2026/12/08/liang-tai-amlogic-dian-shi-root-qing-li-yu-zhuang-ti-huan-zhuo-mian/"/>
+    <id>https://superfreazy.github.io/2026/12/08/liang-tai-amlogic-dian-shi-root-qing-li-yu-zhuang-ti-huan-zhuo-mian/</id>
+    <published>2026-12-08T13:30:00.000Z</published>
+    <updated>2026-12-08T13:31:46.646Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;家里有两台 2019 年的 Amlogic 智能电视，一台 TP.ATM30.PB818（国内风行 StarkOS，512M 内存），一台 DASHI FengGuoOS CV920H（42 寸，userdebug / test-keys）。都还跑在 Android</summary>
+        
+      
+    
+    
+    
+    <category term="折腾" scheme="https://superfreazy.github.io/categories/%E6%8A%98%E8%85%BE/"/>
+    
+    
+    <category term="Amlogic" scheme="https://superfreazy.github.io/tags/Amlogic/"/>
+    
+    <category term="Android 5.1" scheme="https://superfreazy.github.io/tags/Android-5-1/"/>
+    
+    <category term="TV" scheme="https://superfreazy.github.io/tags/TV/"/>
+    
+    <category term="root" scheme="https://superfreazy.github.io/tags/root/"/>
+    
+    <category term="刷机" scheme="https://superfreazy.github.io/tags/%E5%88%B7%E6%9C%BA/"/>
+    
+    <category term="桌面替换" scheme="https://superfreazy.github.io/tags/%E6%A1%8C%E9%9D%A2%E6%9B%BF%E6%8D%A2/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>把反复重启 + 触摸失灵的一加 6（enchilada）救回来，刷成 Linux 小终端</title>
+    <link href="https://superfreazy.github.io/2026/12/08/yi-jia-6-jiu-zhuan-gai-zao-cheng-linux-xiao-zhong-duan/"/>
+    <id>https://superfreazy.github.io/2026/12/08/yi-jia-6-jiu-zhuan-gai-zao-cheng-linux-xiao-zhong-duan/</id>
+    <published>2026-12-08T12:35:00.000Z</published>
+    <updated>2026-12-08T12:31:43.200Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;家里有一台 2018 年的一加 6（代号 &lt;strong&gt;enchilada&lt;/strong&gt;，骁龙 845 / 8GB / 256GB）。它现在是”反复自动重启 + 触摸失灵”的半砖状态——Android 起不来了，手指点屏幕也没反应。但硬件底子还在，救回来刷成掌上</summary>
+        
+      
+    
+    
+    
+    <category term="折腾" scheme="https://superfreazy.github.io/categories/%E6%8A%98%E8%85%BE/"/>
+    
+    
+    <category term="刷机" scheme="https://superfreazy.github.io/tags/%E5%88%B7%E6%9C%BA/"/>
+    
+    <category term="Linux" scheme="https://superfreazy.github.io/tags/Linux/"/>
+    
+    <category term="enchilada" scheme="https://superfreazy.github.io/tags/enchilada/"/>
+    
+    <category term="SDM845" scheme="https://superfreazy.github.io/tags/SDM845/"/>
+    
+    <category term="Nura" scheme="https://superfreazy.github.io/tags/Nura/"/>
+    
+    <category term="EDL" scheme="https://superfreazy.github.io/tags/EDL/"/>
+    
+    <category term="救砖" scheme="https://superfreazy.github.io/tags/%E6%95%91%E7%A0%96/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>把红米 Note 5（whyred）改造成 7×24 内网 Linux 服务器</title>
+    <link href="https://superfreazy.github.io/2026/12/08/hong-mi-note5-gai-zao-cheng-linux-xiao-fu-wu-qi/"/>
+    <id>https://superfreazy.github.io/2026/12/08/hong-mi-note5-gai-zao-cheng-linux-xiao-fu-wu-qi/</id>
+    <published>2026-12-08T11:20:00.000Z</published>
+    <updated>2026-12-08T11:15:05.409Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;一台 2018 年的红米 Note 5（代号 &lt;strong&gt;whyred&lt;/strong&gt;，骁龙 636 / 6GB RAM / 64GB）在抽屉里躺了很久。跑 MIUI 已经卡到不能看，但硬件底子还在——拿它当一台常年开机的内网 Linux</summary>
+        
+      
+    
+    
+    
+    <category term="折腾" scheme="https://superfreazy.github.io/categories/%E6%8A%98%E8%85%BE/"/>
+    
+    
+    <category term="刷机" scheme="https://superfreazy.github.io/tags/%E5%88%B7%E6%9C%BA/"/>
+    
+    <category term="Linux" scheme="https://superfreazy.github.io/tags/Linux/"/>
+    
+    <category term="whyred" scheme="https://superfreazy.github.io/tags/whyred/"/>
+    
+    <category term="SDM636" scheme="https://superfreazy.github.io/tags/SDM636/"/>
+    
+    <category term="postmarketOS" scheme="https://superfreazy.github.io/tags/postmarketOS/"/>
+    
+    <category term="Landlock" scheme="https://superfreazy.github.io/tags/Landlock/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>把小米 Note（virgo）改造成 7×24 内网 Linux 服务器</title>
+    <link href="https://superfreazy.github.io/2026/12/08/xiao-mi-note-gai-zao-cheng-linux-xiao-fu-wu-qi/"/>
+    <id>https://superfreazy.github.io/2026/12/08/xiao-mi-note-gai-zao-cheng-linux-xiao-fu-wu-qi/</id>
+    <published>2026-12-08T10:10:00.000Z</published>
+    <updated>2026-12-08T10:10:48.086Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;家里有一台 2014 年的小米 Note LTE（代号 &lt;strong&gt;virgo&lt;/strong&gt;，骁龙 801 / MSM8974Pro / 3GB RAM）。与其让它吃灰，不如刷成一台低功耗的内网 Linux 小服务器。&lt;/p&gt;
+&lt;p&gt;这篇介绍开源项目</summary>
+        
+      
+    
+    
+    
+    <category term="折腾" scheme="https://superfreazy.github.io/categories/%E6%8A%98%E8%85%BE/"/>
+    
+    
+    <category term="刷机" scheme="https://superfreazy.github.io/tags/%E5%88%B7%E6%9C%BA/"/>
+    
+    <category term="virgo" scheme="https://superfreazy.github.io/tags/virgo/"/>
+    
+    <category term="MSM8974" scheme="https://superfreazy.github.io/tags/MSM8974/"/>
+    
+    <category term="Linux" scheme="https://superfreazy.github.io/tags/Linux/"/>
+    
+    <category term="Alpine" scheme="https://superfreazy.github.io/tags/Alpine/"/>
+    
+    <category term="Docker" scheme="https://superfreazy.github.io/tags/Docker/"/>
+    
+  </entry>
   
   <entry>
     <title>把联想 A688T 旧手机改造成 7×24 内网 Linux 服务器</title>
@@ -38,17 +181,17 @@
     <category term="折腾" scheme="https://superfreazy.github.io/categories/%E6%8A%98%E8%85%BE/"/>
     
     
+    <category term="刷机" scheme="https://superfreazy.github.io/tags/%E5%88%B7%E6%9C%BA/"/>
+    
+    <category term="Linux" scheme="https://superfreazy.github.io/tags/Linux/"/>
+    
+    <category term="Docker" scheme="https://superfreazy.github.io/tags/Docker/"/>
+    
     <category term="A688T" scheme="https://superfreazy.github.io/tags/A688T/"/>
     
     <category term="MT6582" scheme="https://superfreazy.github.io/tags/MT6582/"/>
     
-    <category term="Linux" scheme="https://superfreazy.github.io/tags/Linux/"/>
-    
     <category term="Debian" scheme="https://superfreazy.github.io/tags/Debian/"/>
-    
-    <category term="Docker" scheme="https://superfreazy.github.io/tags/Docker/"/>
-    
-    <category term="刷机" scheme="https://superfreazy.github.io/tags/%E5%88%B7%E6%9C%BA/"/>
     
   </entry>
   
